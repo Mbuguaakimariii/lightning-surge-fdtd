@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+
+# default output folder of run_studies.py (the figures in the README live in docs/)
+results/
