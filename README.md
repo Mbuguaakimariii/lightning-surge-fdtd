@@ -2,8 +2,7 @@
 
 A small Python simulation of a lightning surge travelling along an overhead
 line, bouncing off the far end, and (optionally) getting clamped by a surge
-arrester. It started as a project for a programming and simulation unit in my
-electrical engineering degree, and I've since cleaned it up and added tests.
+arrester.
 
 ![surge hitting an arrester](docs/surge_animation.gif)
 
